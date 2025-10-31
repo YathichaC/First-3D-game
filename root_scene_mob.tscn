@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://biyxkr4c1qbh5"]
+
+[ext_resource type="PackedScene" uid="uid://u1thvkiged4l" path="res://art/Wizard.glb" id="1_kfxpj"]
+[ext_resource type="PackedScene" uid="uid://c2s72gkrqiba3" path="res://cute_mouse/scene.gltf" id="2_tb5ic"]
+
+[node name="Root Scene" instance=ExtResource("1_kfxpj")]
+
+[node name="Sketchfab_Scene" parent="RootNode" index="0" instance=ExtResource("2_tb5ic")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08647, 0)
+
+[node name="CharacterArmature" parent="RootNode" index="1"]
+visible = false
